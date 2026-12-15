@@ -1,0 +1,28 @@
+{
+  "name": "fsd_mt2",
+  "version": "1.0.0",
+  "description": "\"# FSD_MT2_CSE16_2500320100394\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhavishya7001yadav-hash/FSD_MT2_CSE16_2500320100394.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bhavishya7001yadav-hash/FSD_MT2_CSE16_2500320100394/issues"
+  },
+  "homepage": "https://github.com/bhavishya7001yadav-hash/FSD_MT2_CSE16_2500320100394#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
